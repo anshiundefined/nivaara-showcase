@@ -1,0 +1,241 @@
+# Nivaara Nest Therapy: website and brand
+
+**Live site:** [nivaaranesttherapy.in](https://nivaaranesttherapy.in)
+**Designed and built by** [anshiundefined](https://github.com/anshiundefined) with [quantroninblue](https://github.com/quantroninblue)
+**For** Nivaara Nest Therapy, an online counselling practice in India co-founded by counselling psychologists Cherry Narang and Shambhavi Shastri
+
+![Home page](01-home-desktop.png)
+
+This repository is a case study. It shows what I built for Nivaara Nest and, more importantly, *why*. Building a therapy website is only partly a technical job. The rest is brand and care: every page has to tell someone who might be anxious, low on money or unsure about therapy that they're welcome here, before they read a single word about services.
+
+> The source code is private. This repo holds the write-up and screenshots only. See [Copyright](#copyright).
+
+---
+
+## Contents
+
+1. [The brief](#the-brief)
+2. [Brand: a soft nest](#brand-a-soft-nest)
+3. [Nivi, the otter guide](#nivi-the-otter-guide)
+4. [Low-stimulation mode](#low-stimulation-mode)
+5. [Accessibility settings](#accessibility-settings)
+6. [Hindi, not an afterthought](#hindi-not-an-afterthought)
+7. [Honest pricing](#honest-pricing)
+8. [Booking without a Google Form](#booking-without-a-google-form)
+9. [A private inbox for the therapists](#a-private-inbox-for-the-therapists)
+10. [Blog and guides: being findable](#blog-and-guides-being-findable)
+11. [Policies in plain language](#policies-in-plain-language)
+12. [Social media, drawn in code](#social-media-drawn-in-code)
+13. [How it's built](#how-its-built)
+14. [Copyright](#copyright)
+
+---
+
+## The brief
+
+Nivaara Nest offers affordable, inclusive online therapy in English and Hindi across India. The practice is queer-affirmative, neurodivergent- and disability-affirming, trauma-informed, and conscious of how caste, religion and family shape life in India.
+
+The site had to:
+
+- make therapy feel **approachable**, not clinical or salesy
+- be **usable by the people the practice says it serves**, including people in distress, neurodivergent and disabled visitors, and Hindi speakers
+- let people **book real sessions** without bouncing between WhatsApp, Google Forms and email
+- keep client information **private and inside the clinic's own accounts**
+- be found by people searching for affordable therapy in India
+
+My working rule: **if the practice makes a promise, the website should keep it.** "Disability-affirming" means nothing if the site is hard to read. "Affordable" means nothing if the price is hidden.
+
+---
+
+## Brand: a soft nest
+
+The tagline is *"Therapy that feels safe & within reach."* Every visual choice supports one of those two ideas.
+
+| Choice | Why |
+|---|---|
+| **Sage green, warm cream, peach and terracotta** | Calm, earthy and warm. Deliberately not the clinical blue-and-white of hospitals, or the bright gradients of wellness apps. |
+| **Young Serif for headings** | Friendly and a little old-fashioned, like a handwritten note, so it feels human rather than corporate. |
+| **Atkinson Hyperlegible for body text** | A typeface designed by the Braille Institute to be easy to read for people with low vision. Readability is part of the brand. |
+| **Rounded shapes, soft shadows, lots of space** | Nothing sharp, crowded or urgent. The page gives you room to breathe. |
+| **Plain, warm copy** | "Take your time here, there's no rush." No jargon, no pressure, no "best therapist in India" claims. |
+
+The home page starts with a simple question, *"How are you feeling today?"*, with five otter moods to tap. It sets the tone that the site is for you, not for selling.
+
+![Therapists section](07-therapists.png)
+
+The therapists section shows the two people, their own words, what they help with, their approaches and their real training. People choosing a therapist want to know who they'll actually be talking to.
+
+---
+
+## Nivi, the otter guide
+
+Therapy can feel intimidating to start. Nivi is a small otter who lives in the corner of the site and makes the first step lighter.
+
+- **Helps people find their way:** booking, prices, which therapist might suit them, what happens in a first session.
+- **Offers calming tools in the moment:** a guided one-minute breathing circle, 5-4-3-2-1 grounding, **JPMR** (progressive muscle relaxation) and **TIPP** (a DBT skill for overwhelming emotions), each with safety notes.
+- **Is honest about what it is.** Nivi introduces itself as "a guide, not a therapist."
+- **Is careful with crisis.** If someone types something that suggests they may be in danger, Nivi stops everything else and shows Indian crisis helplines (Tele-MANAS 14416, KIRAN and 112) instead of chatting.
+- **Can read aloud** for people who prefer listening.
+
+<img src="09-nivi-grounding.png" alt="Nivi offering grounding exercises" width="320">
+
+**Nivi is drawn entirely in code** (SVG shapes and gradients), not generated by an AI image tool. That keeps the mascot original, consistent everywhere and easy to change, and it's a deliberate choice about using AI design tools ethically.
+
+---
+
+## Low-stimulation mode
+
+![Low-stimulation mode](03-low-stimulation-mode.png)
+
+A lot of people visit a therapy website on a bad day: anxious, overwhelmed, having a panic attack, sensory-sensitive, autistic, ADHD, or with a migraine. A busy page with movement and lots of text can be too much in that state.
+
+The moon button in the header turns on **low-stimulation mode** in one tap:
+
+- all animation stops
+- colours are muted and illustrations are desaturated
+- secondary text and extra sections are hidden, and headings use shorter copy
+- what's left is the essentials: who we are, what it costs, how to book, and where to get help now
+
+It's one tap, not hidden in a settings menu, because the person who needs it most has the least energy to look for it.
+
+---
+
+## Accessibility settings
+
+![Accessibility settings](04-accessibility-settings.png)
+
+The accessibility panel lets each visitor make the site comfortable for them:
+
+| Setting | Who it helps |
+|---|---|
+| **Text size** (four steps) | Low vision, reading on small phones, older visitors |
+| **Easy-read text** (Lexend font, wider spacing) | Dyslexia, reading fatigue |
+| **High contrast** | Low vision, bright sunlight |
+| **Underline links** | Colour blindness, cognitive load |
+| **Dark mode** | Light sensitivity, migraines, night-time browsing |
+| **Nivi reads aloud** | People who find listening easier than reading |
+| **Language** | Hindi or English |
+
+Settings are remembered on that device and carry over to the blog and guide pages.
+
+Behind the scenes the site also has a skip-to-content link, keyboard-friendly controls and visible focus outlines. Images and icons are labelled for screen readers, and the site respects the device's "reduce motion" setting.
+
+![Dark mode with easy-read text](05-dark-easy-read.png)
+
+**Why it was necessary:** the practice calls itself disability- and neurodivergent-affirming. That has to be true of the first thing a client touches, which is the website.
+
+---
+
+## Hindi, not an afterthought
+
+![Hindi version](06-hindi.png)
+
+Many people feel things most clearly in the language they grew up with. One tap switches the whole site, the booking form and Nivi into Hindi, written to sound natural rather than machine-translated. The site uses fonts made for Devanagari, so Hindi looks as considered as English.
+
+---
+
+## Honest pricing
+
+![Sliding scale](08-sliding-scale.png)
+
+Cost is the main reason people in India put off therapy, so the price is shown upfront, with no "contact us for pricing".
+
+- **Sliding scale:** ₹800, ₹1,000 or ₹1,200 per session. The client chooses.
+- **Honour system:** no income proof and no questions. The care, the therapist and the 50 minutes are the same at every price.
+- **Pay it forward:** if you can pay ₹1,200, it helps keep the ₹800 spot open for a student or someone having a hard month.
+- **Free 15-minute intro call**, so nobody pays before knowing whether it feels right.
+- A clear note for **international clients** (₹1,500 per session).
+
+---
+
+## Booking without a Google Form
+
+<img src="10-booking-real-slots.png" alt="Picking a real free time" width="320"> <img src="11-free-call-form.png" alt="Free intro call form" width="320">
+
+Before, booking meant a WhatsApp message, then a Google Form, then back-and-forth to find a time. Now it all happens on the site:
+
+1. Choose a **free intro call** or a **therapy session**.
+2. For sessions: add your details at your own pace, choose a therapist (or "whoever's free first") and the format (video, camera off, audio or text), then pick a **real free time** from the clinic's calendar.
+3. Choose your price, review everything and send.
+4. The therapist reviews the request. Payment details are emailed only after they accept.
+
+Why it's built this way:
+
+- **Fewer steps, fewer drop-offs.** Every hand-off is a moment someone might give up.
+- **Real availability.** People only see times that are actually free, including each therapist's working hours.
+- **Privacy.** Intake answers go straight to the clinic's own private Google Sheet. They never go into calendar entries or notification emails.
+- **Respect for the therapist.** Nothing is confirmed until a therapist has read the intake and agreed it's a good fit.
+- **Gentle wording.** It's okay to share only what you're comfortable sharing, and under-18s are asked for a parent or guardian's consent.
+
+---
+
+## A private inbox for the therapists
+
+![Therapist inbox](12-therapist-inbox.png)
+
+Cherry and Shambhavi have their own inbox on the site (screenshots use sample data only):
+
+- **Sign-in by emailed code** to the clinic mailbox, with no passwords to forget. Both therapists can sign in at the same time.
+- **Pending, upcoming and past** requests, with the full intake shown only after sign-in.
+- **Accept, decline, mark as paid or cancel.** Each action updates the clinic calendar and emails the client automatically.
+
+![Private intake view](13-private-intake-review.png)
+
+---
+
+## Blog and guides: being findable
+
+![Blog](17-blog.png)
+
+A beautiful site doesn't help anyone who can't find it. Big platforms dominate searches like "affordable therapy", so the site targets the more specific searches real people make:
+
+- **Guide pages:** affordable online therapy in India, therapy in Hindi, therapy for anxiety, queer-affirmative therapy, DBT, somatic therapy, IFS, REBT, CBT, and what happens in a first session.
+- **Blog articles** under the therapists' names, on things clients actually ask: finding an affordable therapist, whether online therapy works, therapy in your own language, JPMR and TIPP.
+- Structured data, a sitemap and clean page titles so Google understands each page.
+
+![Guide page](16-guide-page.png)
+
+The therapists can **write, edit and publish articles and guides themselves**, including cover photos and photos inside the text, from their inbox, without touching code:
+
+![Blog and guides dashboard](14-blog-and-guides-dashboard.png)
+![Article editor](15-article-editor.png)
+
+---
+
+## Policies in plain language
+
+![Policies](18-plain-language-policies.png)
+
+The privacy policy, terms, cancellations and consent for online therapy are written for a worried person reading on their phone, not for a lawyer. They're clear about confidentiality and its limits, what's stored and where, the no-refund-but-reschedule policy, and that the practice is **not an emergency service**, with helplines always one tap away from "Need help now?".
+
+---
+
+## Social media, drawn in code
+
+The same brand carries onto Instagram and WhatsApp. These were also drawn in code rather than generated with AI images.
+
+<img src="nivi-instagram-story.png" alt="Interactive Instagram story with Nivi" width="100%">
+
+<img src="website-live-story.png" alt="Website launch story" width="240"> <img src="website-live-whatsapp.png" alt="WhatsApp announcement" width="320">
+
+---
+
+## How it's built
+
+- **Front end:** a fast static site in HTML, CSS and plain JavaScript (no heavy framework), hosted on Cloudflare
+- **Back end:** Google Apps Script in the clinic's own Google account (Sheets for records, Calendar for availability and holds, Gmail for notifications, Drive for blog photos)
+- **Privacy:** no ad trackers or analytics scripts; client data stays in the clinic's account
+- **Mobile first:** tested at phone widths, with large tap targets
+
+Both mobile and desktop were designed together:
+
+<img src="02-home-mobile.png" alt="Mobile home page" width="320">
+
+---
+
+## Copyright
+
+© 2026 anshiundefined and quantroninblue. Content, brand and photographs © Nivaara Nest Therapy.
+**All rights reserved.** This repository is a portfolio showcase and is not licensed for reuse. Please don't copy the design, code, copy or the Nivi character.
+
+If you'd like something similar for your own practice or brand, reach out to me on GitHub.
